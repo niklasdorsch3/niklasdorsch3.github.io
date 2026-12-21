@@ -154,7 +154,7 @@
     },
     "village_landscape_2": {
       "title": "Village Landscape 2",
-      "medium": "Oil on Canvas",
+      "medium": "Oil on Board",
       "year": "2026",
       "dimensions": "12\" x 36\"",
       "filename": "village_landscape_2.jpeg",
@@ -170,7 +170,7 @@
     },
     "strandraeuber": {
       "title": "Strandräuber (Beach Robber)",
-      "medium": "Oil on Canvas",
+      "medium": "Oil on Gesso Board",
       "year": "2026",
       "dimensions": "12\" x 9\"",
       "filename": "strandraeuber.jpeg",
@@ -186,7 +186,7 @@
     },
     "clinton_464": {
       "title": "464 Clinton Ave",
-      "medium": "Oil on Canvas",
+      "medium": "Oil on Canvas Board",
       "year": "2026",
       "dimensions": "12\" x 16\"",
       "filename": "clinton_464.jpeg",
@@ -309,8 +309,64 @@
       "medium": "Oil on Canvas",
       "year": "2026",
       "dimensions": "47\" x 43\"",
-      "filename": "",
-      "description": "PLACEHOLDER - awaiting image; not yet shown in any collection"
+      "filename": "the_house.jpeg",
+      "description": ""
+    },
+    "cs_2": {
+      "title": "The Bear",
+      "medium": "Oil on Linen",
+      "year": "2026",
+      "dimensions": "24\" x 48\"",
+      "filename": "the_bear.jpeg",
+      "description": ""
+    },
+    "cs_3": {
+      "title": "Peace Treaty 1/2",
+      "medium": "Oil on wood panel with wood relief",
+      "year": "2026",
+      "dimensions": "42\" x 48\"",
+      "filename": "peace_treaty_1.jpeg",
+      "description": ""
+    },
+    "cs_4": {
+      "title": "Peace Treaty 2/2",
+      "medium": "Oil on wood panel with wood relief",
+      "year": "2026",
+      "dimensions": "42\" x 48\"",
+      "filename": "peace_treaty_2.jpeg",
+      "description": ""
+    },
+    "cs_5": {
+      "title": "Power Station 1/2",
+      "medium": "Oil on wood panel with wood relief",
+      "year": "2026",
+      "dimensions": "24\" x 26\"",
+      "filename": "power_station_1.jpeg",
+      "description": ""
+    },
+    "cs_6": {
+      "title": "Power Station 2/2",
+      "medium": "Oil on wood panel with wood relief",
+      "year": "2026",
+      "dimensions": "24\" x 26\"",
+      "filename": "power_station_2.jpeg",
+      "description": ""
+    },
+    "cs_7": {
+      "title": "The Hill",
+      "medium": "Oil on Linen",
+      "year": "2026",
+      "dimensions": "22.5\" x 30\"",
+      "filename": "the_hill.jpeg",
+      "description": ""
+    },
+    "cs_8": {
+      "title": "The Ceramics Shop",
+      "medium": "Oil on constructed wood panel with relief, and ceramic",
+      "year": "2026",
+      "dimensions": "24\" x 20\" x 6\"",
+      "filename": "ceramics_shop.jpeg",
+      "description": "In collaboration with Yumi Nagumo"
     }
   },
   "collections": {
@@ -327,15 +383,15 @@
     "collection_studies_from_class": {
       "title": "Studio Studies",
       "description": "",
-      "artworks": ["raymond_sleeping", "nude_and_raymond", "raymond_reading", "poisoned_man", "still_life"]
+      "artworks": ["raymond_sleeping", "nude_and_raymond", "raymond_reading"]
     },
-    "collection_landscapes": {
-      "title": "Landscapes",
+    "collection_cross_section": {
+      "title": "Cross Section",
       "description": "",
-      "artworks": ["manhattan", "lake_landscape"]
+      "artworks": ["the_house", "cs_2", "cs_3", "cs_4", "cs_5", "cs_6", "cs_7", "cs_8"]
     }
   },
   "homepage": {
-    "collections": ["collection_village_moment", "collection_studies_from_class", "collection_landscapes", "collection_clinton_washington"]
+    "collections": ["collection_village_moment", "collection_cross_section", "collection_clinton_washington", "collection_studies_from_class"]
   }
 }
