@@ -387,11 +387,11 @@
     },
     "collection_cross_section": {
       "title": "Cross Section",
-      "description": "",
+      "description": "A cross section reveals the many parts that are inside of something. Made with oil paint, wood relief and ceramic, the paintings in Cross Section lay open houses, a power station and a neighborhood. Inside are frozen moments that carry a sense of unease and whimsy. Multiple memories are enshrined alongside one another, making it possible to trace connections between events and unsettle the chronological order of memory as a whole.",
       "artworks": ["the_house", "cs_2", "cs_3", "cs_4", "cs_5", "cs_6", "cs_7", "cs_8"]
     }
   },
   "homepage": {
-    "collections": ["collection_village_moment", "collection_cross_section", "collection_clinton_washington", "collection_studies_from_class"]
+    "collections": ["collection_cross_section", "collection_village_moment", "collection_clinton_washington", "collection_studies_from_class"]
   }
 }
